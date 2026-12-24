@@ -1,0 +1,170 @@
+[
+  {
+    "job_id": "JOB-0001",
+    "station": "Station 1",
+    "arrival_min": 6,
+    "process_min": 5,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0002",
+    "station": "Station 2",
+    "arrival_min": 43,
+    "process_min": 3,
+    "priority": "high"
+  },
+  {
+    "job_id": "JOB-0003",
+    "station": "Station 3",
+    "arrival_min": 50,
+    "process_min": 3,
+    "priority": "low"
+  },
+  {
+    "job_id": "JOB-0004",
+    "station": "Station 4",
+    "arrival_min": 57,
+    "process_min": 9,
+    "priority": "high"
+  },
+  {
+    "job_id": "JOB-0005",
+    "station": "Station 5",
+    "arrival_min": 8,
+    "process_min": 7,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0006",
+    "station": "Station 1",
+    "arrival_min": 27,
+    "process_min": 7,
+    "priority": "low"
+  },
+  {
+    "job_id": "JOB-0007",
+    "station": "Station 2",
+    "arrival_min": 44,
+    "process_min": 6,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0008",
+    "station": "Station 3",
+    "arrival_min": 33,
+    "process_min": 5,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0009",
+    "station": "Station 4",
+    "arrival_min": 32,
+    "process_min": 10,
+    "priority": "low"
+  },
+  {
+    "job_id": "JOB-0010",
+    "station": "Station 5",
+    "arrival_min": 24,
+    "process_min": 6,
+    "priority": "high"
+  },
+  {
+    "job_id": "JOB-0011",
+    "station": "Station 1",
+    "arrival_min": 51,
+    "process_min": 10,
+    "priority": "low"
+  },
+  {
+    "job_id": "JOB-0012",
+    "station": "Station 2",
+    "arrival_min": 44,
+    "process_min": 7,
+    "priority": "high"
+  },
+  {
+    "job_id": "JOB-0013",
+    "station": "Station 3",
+    "arrival_min": 20,
+    "process_min": 7,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0014",
+    "station": "Station 4",
+    "arrival_min": 38,
+    "process_min": 4,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0015",
+    "station": "Station 5",
+    "arrival_min": 24,
+    "process_min": 7,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0016",
+    "station": "Station 1",
+    "arrival_min": 4,
+    "process_min": 5,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0017",
+    "station": "Station 2",
+    "arrival_min": 31,
+    "process_min": 4,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0018",
+    "station": "Station 3",
+    "arrival_min": 60,
+    "process_min": 9,
+    "priority": "low"
+  },
+  {
+    "job_id": "JOB-0019",
+    "station": "Station 4",
+    "arrival_min": 1,
+    "process_min": 2,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0020",
+    "station": "Station 5",
+    "arrival_min": 54,
+    "process_min": 5,
+    "priority": "low"
+  },
+  {
+    "job_id": "JOB-0021",
+    "station": "Station 1",
+    "arrival_min": 23,
+    "process_min": 3,
+    "priority": "high"
+  },
+  {
+    "job_id": "JOB-0022",
+    "station": "Station 2",
+    "arrival_min": 9,
+    "process_min": 8,
+    "priority": "high"
+  },
+  {
+    "job_id": "JOB-0023",
+    "station": "Station 3",
+    "arrival_min": 35,
+    "process_min": 2,
+    "priority": "medium"
+  },
+  {
+    "job_id": "JOB-0024",
+    "station": "Station 4",
+    "arrival_min": 60,
+    "process_min": 1,
+    "priority": "low"
+  }
+]

@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+job_id,JOB-0001,Synthetic identifier; preserve as text
+station,Station 1,Station; fictional practice value
+arrival_min,6,Arrival min; fictional practice value
+process_min,5,Process min; fictional practice value
+priority,medium,Priority; fictional practice value

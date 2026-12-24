@@ -1,0 +1,25 @@
+job_id,station,arrival_min,process_min,priority
+JOB-0001,Station 1,6,5,medium
+JOB-0002,Station 2,43,3,high
+JOB-0003,Station 3,50,3,low
+JOB-0004,Station 4,57,9,high
+JOB-0005,Station 5,8,7,medium
+JOB-0006,Station 1,27,7,low
+JOB-0007,Station 2,44,6,medium
+JOB-0008,Station 3,33,5,medium
+JOB-0009,Station 4,32,10,low
+JOB-0010,Station 5,24,6,high
+JOB-0011,Station 1,51,10,low
+JOB-0012,Station 2,44,7,high
+JOB-0013,Station 3,20,7,medium
+JOB-0014,Station 4,38,4,medium
+JOB-0015,Station 5,24,7,medium
+JOB-0016,Station 1,4,5,medium
+JOB-0017,Station 2,31,4,medium
+JOB-0018,Station 3,60,9,low
+JOB-0019,Station 4,1,2,medium
+JOB-0020,Station 5,54,5,low
+JOB-0021,Station 1,23,3,high
+JOB-0022,Station 2,9,8,high
+JOB-0023,Station 3,35,2,medium
+JOB-0024,Station 4,60,1,low
