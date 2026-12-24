@@ -1,0 +1,4 @@
+job_id,station,arrival_min,process_min,priority
+JOB-SYN-201,Station 1,10,6,medium
+JOB-SYN-202,Station 1,10,4,low
+JOB-SYN-204,Station 1,11,2,high
