@@ -1,0 +1,7 @@
+﻿SWYNEX Task 3: Discrete-Event Simulation Validation Log
+Timestamp: 2026-12-24 10:26:05
+=======================================================
+[T01] PASS | Exit 0; 24 jobs completed, 72 discrete events, 0 violations (Simulation complete: 24 jobs, 72 events, makespan=69 min, violations=0)
+[T02] PASS | Exit 2; INPUT_VALIDATION_ERROR: Row 2 (JOB-SYN-001): Invalid or missing arrival_min ''; Row 3 (JOB-SYN-002): Invalid or missing priority ''
+[T03] PASS | Exit 3; 2 jobs rejected; CONSTRAINT_VIOLATION: MAX_PROCESS_EXCEEDED: JOB-SYN-101 at Station 1 has process_min=18 > 15; QUEUE_OVERFLOW: JOB-SYN-105 at Station 2 at t=13 (depth 3 > 2); MAX_WAIT_EXCEEDED: JOB-SYN-103 at Station 2 waited 11 min > 10 min; MAX_WAIT_EXCEEDED: JOB-SYN-104 at Station 2 waited 20 min > 10 min
+[T04] PASS | Exit 0; start_min: JOB-SYN-201=10, JOB-SYN-204=16, JOB-SYN-202=18

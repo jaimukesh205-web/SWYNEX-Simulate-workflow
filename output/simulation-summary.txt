@@ -1,0 +1,8 @@
+﻿SWYNEX Discrete-Event Simulation Summary
+========================================
+Input file           : data\raw\practice-data.csv
+Total input jobs     : 24
+Total completed jobs : 24
+Total discrete events: 72
+Overall makespan     : 69 min (shift window: 75 min)
+Constraint violations: 0
